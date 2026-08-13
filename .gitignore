@@ -25,8 +25,5 @@ Thumbs.db
 *.swo
 *~
 
-# --- Preserved (NOT ignored) ---
-# prompt.txt         — task instruction (kept tracked)
-# segy_viewer.py     — main application source
-# buildWithNuitka.sh — build script
-# SEGY_Viewer_Manual_RU.docx — user manual
+# Task instruction (not tracked in version control)
+prompt.txt
