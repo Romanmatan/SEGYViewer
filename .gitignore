@@ -1,0 +1,32 @@
+# Build artifacts (Nuitka)
+segy_viewer.bin
+segy_viewer.build/
+segy_viewer.dist/
+segy_viewer.onefile-build/
+nuitka-crash-report.xml
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Preserved (NOT ignored) ---
+# prompt.txt         — task instruction (kept tracked)
+# segy_viewer.py     — main application source
+# buildWithNuitka.sh — build script
+# SEGY_Viewer_Manual_RU.docx — user manual
